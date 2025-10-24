@@ -49,7 +49,8 @@ Submit Claims: Lecturers can log in and submit claims for their worked hours.
 Responsive Design: The application is accessible on both desktop and mobile devices.
 User Authentication: Supports login functionality (if implemented) to ensure only authorized users can submit or manage claims.
 
-
+##💻 Meet The Author
+Mualusi Ramaremisa (ST10125198)
 
 
 This application provides an efficient way for institutions to manage lecturer payments, ensuring that claims are handled systematically and that lecturers can easily submit their work hours for approval.
